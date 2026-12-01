@@ -13,7 +13,7 @@ tags:
 
 생터성경사역원의 ‘말씀이 삶이 되는’ 정신을 품고 생터의 세계 각 지부와 긴밀히 연계하여, 언어와 국경을 넘어서 살아 있는 말씀으로 다음 세대를 세우는 새로운 말씀 부흥의 파도를 온 열방으로 확장합니다. 
 
-# 그 첫걸음, 필리핀 영어단기 선교 출범!  
+# 그 첫걸음, 필리핀 영어단기 선교 출범!
 
 # 10개월의 구슬땀, 55일 카운트다운 돌입…
 
@@ -21,7 +21,7 @@ tags:
 
 지난 9월에 Zoom으로 전체가 모여서 했던 실체성 영상입니다. 
 
-[<iframe width="560" height="315" src="https://www.youtube.com/embed/veE8pBa_zx8?si=86quQluLcunu-Lzi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>](<<iframe width="560" height="315" src="https://www.youtube.com/embed/veE8pBa_zx8?si=86quQluLcunu-Lzi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>>)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/veE8pBa_zx8?si=86quQluLcunu-Lzi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 이 친쌤들이 언어를 넘고 국경을 넘어 열방으로 첫발을 내딛습니다. 
 
@@ -39,13 +39,13 @@ tags:
 
 한 사람의 친쌤이 언어와 국경을 넘어 친구 세대를 세우고, 그 말씀 사역이 온 열방을 향해 퍼져나가는 꿈을 품게 하신 주님, 이번 필리핀 영어 단기 선교가 그 꿈을 향한 귀한 첫 발걸음이 되게 하시는 주님을 찬양합니다. 
 
-
-
 ### YRG 사람들 · 신입 간사 인터뷰
 
 # 새로운 만남, 새로운 부르심
 
 ![](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796088777/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-12-01_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_10.32.37_ozngcc.png)
+
+![정욱 목사 / 순천수정교회 부목사 · YRG 동역간사](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796088984/KakaoTalk_Photo_2026-11-30-12-53-25_003_jzxzje.png)
 
 ### `“말씀대로 살아 보고 놀라는 경험, 그것이 ‘나의 하나님’을 만나게 합니다”`
 
@@ -67,7 +67,7 @@ tags:
 >
 > 앱을 통해 친쌤들과 사역자들을 잘 이어 갈 수 있도록 지혜를 주시고, 교회 사역과 YRG 사역을 함께 감당하는 저희 가정이 지치지 않고 기쁨으로 동역하도록 기도해 주세요.
 
-![](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796089543/KakaoTalk_Photo_2026-11-30-12-53-25_002_y3atlx.png "김화연 사모 / 전남동부 YRG 사역장· YRG 동역간사")
+![김화연 사모 / 전남동부 YRG 사역장· YRG 동역간사](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796089543/KakaoTalk_Photo_2026-11-30-12-53-25_002_y3atlx.png)
 
 ### `“조금 더디더라도 기다려 주는 선생님이 되고 싶어요”`
 
@@ -89,24 +89,24 @@ tags:
 >
 > 세 아이의 엄마이자 사모로서 저희 가정이 말씀 안에서 든든히 세워지고, 함께 섬기는 친쌤들도 지치지 않고 기쁨으로 사역하도록 기도해 주세요.
 
-
-
-![](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796089772/KakaoTalk_Photo_2026-11-30-12-53-24_001_pr9wk9.jpg "김재원 펄 / 북서울 12기 · YRG 청소년국 미디어 파트")
+![김재원 펄 / 북서울 12기 · YRG 청소년국 미디어 파트](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796089772/KakaoTalk_Photo_2026-11-30-12-53-24_001_pr9wk9.jpg)
 
 ### `“속도보다 방향을 잃지 않고 달려가고 싶어요”`
 
-> Q. 자기소개와함께, YRG에서 맡고 있는 사역을 소개해 주세요.
+> ### Q. 자기소개와함께, YRG에서 맡고 있는 사역을 소개해 주세요.
 >
 > 안녕하세요! 올해 스물두 살, 북서울 12기를 졸업한 김재원 펄입니다. 명지전문대학교 뮤직콘텐츠기획학과에 다니고 있고, YRG 청소년국에서 미디어 파트를 맡고 있어요. 영상과 사진, 포스터, SNS로 사역 소식을 전하고, 찬양과 방송, 앱 개발 보조도 함께하고 있습니다.
 >
-> Q. 청소년들과 나이 차이가 크지 않은데, 어떤 모습으로 다가가고 싶나요?
+> ### Q. 청소년들과 나이 차이가 크지 않은데, 어떤 모습으로 다가가고 싶나요?
 >
 > 비슷한 시대를 살아가고 비슷한 고민을 지나왔기 때문에, 청소년들의 눈높이에서 이야기할 수 있다는 게 제 가장 큰 장점이라고 생각해요. 어렵고 멀게 느껴지는 사람이 아니라, 언제든 편하게 다가와 고민을 털어놓을 수 있는 가까운 선배가 되고 싶습니다.
 >
-> Q. 앞으로 이루고 싶은 꿈과 기도제목은 무엇인가요?
+> ### Q. 앞으로 이루고 싶은 꿈과 기도제목은 무엇인가요?
 >
 > YRG 캠프 1,000명 돌파와 원 데이 집회, 그리고 해마다 새롭게 업데이트될 워크북 디자인을 기대하고 있어요. 개인적인목표는 성경방 10번 진행하기입니다!
 >
 > 세상 속으로 점점 더 나아갈수록 속도보다 방향을 잘 잡고 달려갈 수 있도록 기도해 주세요. 앞으로의 진로와 사역 가운데 좋은 사람들과 필요한 경험, 재정을 허락해 주시고, 하나님이 주신 달란트가 한 영혼을 위해, 말씀의 부흥을 위해 귀하게 쓰이기를 소망합니다.
 
-말씀대로 살아 보는 기쁨, 기다려 주는 사랑, 방향을 잃지 않는 용기를 들려준 세 분. 그 고백 깊은 곳에는 다음 세대를 남의 일로 여기지 않는 마음, ‘너는 나다’가 있었습니다. 세 분의 걸음을 통해 하나님이 YRG 가운데 이루어 가실 일들을 기대하며, 새로운 동역자들의 사역과 가정을 위해 함께 기도해 주세요.
+
+
+말씀대로 살아 보는 기쁨, 기다려 주는 사랑, 방향을 잃지 않는 용기를 들려준 세 분. 그 고백 깊은 곳에는 다음 세대를 남의 일로 여기지 않는 마음, ‘너는 나다’가 있었습니다. **세 분의 걸음을 통해 하나님이 YRG 가운데 이루어 가실 일들을 기대하며, 새로운 동역자들의 사역과 가정을 위해 함께 기도해 주세요.**
