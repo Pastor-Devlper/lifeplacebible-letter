@@ -43,7 +43,7 @@ tags:
 
 ![](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796088777/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-12-01_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_10.32.37_ozngcc.png)
 
-![정욱 목사 / 순천수정교회 부목사 · YRG 동역간사](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796088984/KakaoTalk_Photo_2026-11-30-12-53-25_003_jzxzje.png)
+![정욱 목사 / 순천수정교회 부목사 · YRG 동역간사](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_auto,h_339,w_300/c_limit,f_auto,q_auto,w_1920/v1796088984/KakaoTalk_Photo_2026-11-30-12-53-25_003_jzxzje.png)
 
 ### `“말씀대로 살아 보고 놀라는 경험, 그것이 ‘나의 하나님’을 만나게 합니다”`
 
@@ -63,7 +63,7 @@ tags:
 >
 > 앱을 통해 친쌤들과 사역자들을 잘 이어 갈 수 있도록 지혜를 주시고, 교회 사역과 YRG 사역을 함께 감당하는 저희 가정이 지치지 않고 기쁨으로 동역하도록 기도해 주세요.
 
-![김화연 사모 / 전남동부 YRG 사역장· YRG 동역간사](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796089543/KakaoTalk_Photo_2026-11-30-12-53-25_002_y3atlx.png)
+![김화연 사모 / 전남동부 YRG 사역장· YRG 동역간사](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796096049/KakaoTalk_Photo_2026-11-30-12-53-25_002_y3atlx.png)
 
 ### `“조금 더디더라도 기다려 주는 선생님이 되고 싶어요”`
 
@@ -85,7 +85,7 @@ tags:
 >
 > 세 아이의 엄마이자 사모로서 저희 가정이 말씀 안에서 든든히 세워지고, 함께 섬기는 친쌤들도 지치지 않고 기쁨으로 사역하도록 기도해 주세요.
 
-![김재원 펄 / 북서울 12기 · YRG 청소년국 미디어 파트](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796089772/KakaoTalk_Photo_2026-11-30-12-53-24_001_pr9wk9.jpg)
+![김재원 펄 / 북서울 12기 · YRG 청소년국 미디어 파트](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796096100/KakaoTalk_Photo_2026-11-30-12-53-24_001_pr9wk9.jpg)
 
 ### `“속도보다 방향을 잃지 않고 달려가고 싶어요”`
 
@@ -102,8 +102,6 @@ tags:
 > YRG 캠프 1,000명 돌파와 원 데이 집회, 그리고 해마다 새롭게 업데이트될 워크북 디자인을 기대하고 있어요. 개인적인목표는 성경방 10번 진행하기입니다!
 >
 > 세상 속으로 점점 더 나아갈수록 속도보다 방향을 잘 잡고 달려갈 수 있도록 기도해 주세요. 앞으로의 진로와 사역 가운데 좋은 사람들과 필요한 경험, 재정을 허락해 주시고, 하나님이 주신 달란트가 한 영혼을 위해, 말씀의 부흥을 위해 귀하게 쓰이기를 소망합니다.
-
-
 
 말씀대로 살아 보는 기쁨, 기다려 주는 사랑, 방향을 잃지 않는 용기를 들려준 세 분. 그 고백 깊은 곳에는 다음 세대를 남의 일로 여기지 않는 마음, ‘너는 나다’가 있었습니다. **세 분의 걸음을 통해 하나님이 YRG 가운데 이루어 가실 일들을 기대하며, 새로운 동역자들의 사역과 가정을 위해 함께 기도해 주세요.**
 
@@ -122,8 +120,6 @@ tags:
 ![](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796091349/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-12-01_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.15.38_wxakpq.png)
 
 ![](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796091392/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-12-01_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.16.17_en7o7y.png)
-
-
 
 ![](https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796091435/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-12-01_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.17.04_y1cttb.png)
 
