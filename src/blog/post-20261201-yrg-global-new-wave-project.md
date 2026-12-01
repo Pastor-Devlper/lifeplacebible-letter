@@ -4,7 +4,7 @@ title: YRG Global New Wave Project
 pubDate: 2026-12-01
 author: YRG국
 image:
-  url: https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796088343/KakaoTalk_Photo_2026-11-30-12-53-48_e3rskl.jpg
+  url: https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796088213/%E1%84%80%E1%85%B3%E1%84%85%E1%85%B5%E1%86%B71_nuquxz.png
   alt: .
 tags:
   - YRG
