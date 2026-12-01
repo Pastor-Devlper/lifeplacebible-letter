@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: YRG Global New Wave Project
 pubDate: 2026-12-01
 author: YRG국
