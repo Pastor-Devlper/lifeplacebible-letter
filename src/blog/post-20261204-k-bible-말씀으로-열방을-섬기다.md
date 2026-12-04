@@ -3,7 +3,7 @@ title: K-BIBLE, 말씀으로 열방을 섬기다
 pubDate: 2026-12-04
 author: 권준호 사무총장
 image:
-  url: https://res.cloudinary.com/dr5s1mtyi/image/upload/c_crop,g_north_west,h_626,w_1280,y_227/c_limit,f_auto,q_auto,w_1920/v1796358706/%E1%84%8B%E1%85%AF%E1%84%89%E1%85%B5%E1%86%BC%E1%84%90%E1%85%A5%E1%86%AB%E1%84%8C%E1%85%B5%E1%84%87%E1%85%AE%E1%84%89%E1%85%A5%E1%86%AF%E1%84%85%E1%85%B5%E1%86%B8_ttbiy4.jpg
+  url: https://res.cloudinary.com/dr5s1mtyi/image/upload/c_crop,g_north_west,h_626,w_1197,x_27/c_limit,f_auto,q_auto,w_1920/v1796370412/%E1%84%8B%E1%85%AF%E1%84%89%E1%85%B5%E1%86%BC%E1%84%90%E1%85%A5%E1%86%AB%E1%84%8C%E1%85%B5%E1%84%87%E1%85%AE%E1%84%89%E1%85%A5%E1%86%AF%E1%84%85%E1%85%B5%E1%86%B8_ttbiy4.jpg
   alt: 워싱턴 지부 설립
 tags:
   - 미주사역
