@@ -1,10 +1,14 @@
 ---
-title: 이애실 원장님 하와이GBS, 시카고 KCBS 방송국에 뜨다!
+title: 이애실 원장 하와이GBS, 시카고 KCBS 방송국에 뜨다!
 pubDate: 2026-12-07
 author: 황은영 사모 (SI국 디렉터)
 image:
   url: https://res.cloudinary.com/dr5s1mtyi/image/upload/c_limit,f_auto,q_auto,w_1920/v1796625452/%E1%84%80%E1%85%B3%E1%84%85%E1%85%B5%E1%86%B73_hy5743.png
   alt: 시카고 KCBS
+tags:
+  - 이애실 원장
+  - 하와이GBS
+  - 시카고KCBS
 ---
 ## 하와이 GBS 글로벌 복음 방송국
 
