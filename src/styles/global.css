@@ -322,6 +322,17 @@ video {
   border: none;
 }
 
+/* 유튜브/비메오 퍼가기 코드(width="640" height="360")를 그대로 붙여도 본문 폭에 맞춰 16:9로 표시 */
+.post-content iframe[src*="youtube.com/embed"],
+.post-content iframe[src*="youtube-nocookie.com/embed"],
+.post-content iframe[src*="player.vimeo.com"] {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 8px;
+}
+
 .post-content img:hover {
   opacity: 0.85;
 }
