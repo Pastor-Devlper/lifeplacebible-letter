@@ -1,5 +1,5 @@
 ---
-title: 이애실 원장 하와이GBS, 시카고 KCBS 방송국에 뜨다!
+title: 하와이 GBS, 시카고 KCBS방송에서 생터사역 소개
 pubDate: 2026-12-07
 author: 황은영 사모 (SI국 디렉터)
 image:
